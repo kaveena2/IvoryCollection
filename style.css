@@ -1,4 +1,6 @@
 
+/* General Styling */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,94 +8,10 @@
 }
 
 body {
-    background-color: #f0eddf;
-    font-family: Arial, sans-serif;
-}
-
-/* Main Banner */
-
-.hero {
-    width: 100%;
-    min-height: 490px;
-    background-color: #f0eddf;
-
-    display: flex;
-    align-items: center;
-
-    padding: 30px 5%;
-}
-
-/* Image Gallery */
-
-.fashion-gallery {
-    width: 58%;
-    height: 360px;
-
-    display: flex;
-    align-items: center;
-    gap: 10px;
-
-    margin-left: auto;
-}
-
-/* Individual Images */
-
-.fashion-item {
-    flex: 1;
-    height: 100%;
-    overflow: hidden;
-    border-radius: 3px;
-}
-
-.fashion-item img {
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-    display: block;
-
-    transition: transform 0.4s ease;
-}
-
-/* Hover Effect */
-
-.fashion-item:hover img {
-    transform: scale(1.05);
-}
-
-/* Responsive */
-
-@media (max-width: 768px) {
-
-    .hero {
-        min-height: 350px;
-        padding: 20px;
-    }
-
-    .fashion-gallery {
-        width: 100%;
-        height: 260px;
-        gap: 6px;
-    }
-
-}
-body {
     background-color: #ffffff;
     font-family: Arial, sans-serif;
 }
 
-/* Hero Section */
-
-.hero {
-    width: 100%;
-    min-height: 490px;
-    background-color: #D8B895;
-
-    display: flex;
-    align-items: center;
-
-    padding: 30px 5%;
-}
 
 /* Navigation Bar */
 
@@ -112,6 +30,7 @@ body {
     border-bottom: 1px solid #e8e2d7;
 }
 
+
 /* Logo */
 
 .logo {
@@ -121,6 +40,7 @@ body {
     color: #354432;
     font-weight: bold;
 }
+
 
 /* Navigation Links */
 
@@ -147,6 +67,7 @@ body {
     color: #b89570;
 }
 
+
 /* Navigation Icons */
 
 .nav-icons {
@@ -167,7 +88,88 @@ body {
     color: #b89570;
 }
 
-/* Responsive Navigation */
+
+/* Main Hero Section */
+
+.hero {
+    width: 100%;
+    min-height: 490px;
+
+    background-color: #D8B895;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 30px 5%;
+}
+
+
+/* Hero Text Content */
+
+.hero-content {
+    width: 38%;
+
+    color: #354432;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: normal;
+
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: #665849;
+}
+
+
+/* Image Gallery */
+
+.fashion-gallery {
+    width: 58%;
+    height: 360px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Individual Images */
+
+.fashion-item {
+    flex: 1;
+    height: 100%;
+
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.fashion-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Image Hover Effect */
+
+.fashion-item:hover img {
+    transform: scale(1.05);
+}
+
+
+/* Responsive Design */
 
 @media (max-width: 768px) {
 
@@ -181,6 +183,7 @@ body {
     .nav-links {
         order: 3;
         width: 100%;
+
         justify-content: center;
         gap: 15px;
         flex-wrap: wrap;
@@ -190,23 +193,27 @@ body {
         font-size: 11px;
     }
 
-}
+    .hero {
+        flex-direction: column;
+        min-height: auto;
 
-.hero-content {
-    width: 38%;
-    padding-right: 25px;
-    color: #354432;
-}
+        padding: 40px 5%;
+        gap: 30px;
+    }
 
-.hero-content h1 {
-    font-family: Georgia, serif;
-    font-size: 40px;
-    font-weight: normal;
-    margin-bottom: 20px;
-}
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
 
-.hero-content p {
-    font-size: 14px;
-    line-height: 1.8;
-    color: #665849;
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .fashion-gallery {
+        width: 100%;
+        height: 260px;
+        gap: 6px;
+    }
+
 }
