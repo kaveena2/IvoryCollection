@@ -121,6 +121,15 @@ body {
     margin-bottom: 20px;
 }
 
+.hero-content h2 {
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.hero-content h3 {
+    margin-bottom: 15px;
+}
+
 .hero-content p {
     font-size: 14px;
     line-height: 1.8;
@@ -129,7 +138,7 @@ body {
 }
 
 
-/* Image Gallery */
+/* Fashion Gallery */
 
 .fashion-gallery {
     width: 58%;
@@ -141,7 +150,7 @@ body {
 }
 
 
-/* Individual Images */
+/* Individual Fashion Images */
 
 .fashion-item {
     flex: 1;
@@ -162,20 +171,125 @@ body {
 }
 
 
-/* Image Hover Effect */
+/* Fashion Image Hover Effect */
 
 .fashion-item:hover img {
     transform: scale(1.05);
 }
 
 
-/* Responsive Design */
+/* Find Your Style Section */
+
+.style-section {
+    width: 100%;
+    padding: 30px 5%;
+
+    background-color: #ffffff;
+}
+
+
+/* Section Heading */
+
+.heading {
+    text-align: center;
+
+    font-family: Georgia, serif;
+    font-size: 32px;
+
+    color: #354432;
+
+    margin-bottom: 25px;
+}
+
+
+/* CSS GRID */
+
+.style-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+
+/* Individual Grid Cards */
+
+.style-card {
+    position: relative;
+
+    width: 100%;
+    height: 250px;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+
+/* Grid Images */
+
+.style-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Grid Image Hover Effect */
+
+.style-card:hover img {
+    transform: scale(1.08);
+}
+
+
+/* Text on Grid Images */
+
+.style-info {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 20px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.7)
+    );
+}
+
+.style-info h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+
+    margin-bottom: 8px;
+}
+
+.style-info p {
+    font-size: 14px;
+}
+
+
+/* Responsive Design - Tablets */
 
 @media (max-width: 768px) {
 
     .navbar {
         height: auto;
         padding: 20px 5%;
+
         flex-wrap: wrap;
         gap: 20px;
     }
@@ -186,6 +300,7 @@ body {
 
         justify-content: center;
         gap: 15px;
+
         flex-wrap: wrap;
     }
 
@@ -195,6 +310,7 @@ body {
 
     .hero {
         flex-direction: column;
+
         min-height: auto;
 
         padding: 40px 5%;
@@ -206,8 +322,8 @@ body {
         text-align: center;
     }
 
-    .hero-content h1 {
-        font-size: 30px;
+    .hero-content h2 {
+        font-size: 20px;
     }
 
     .fashion-gallery {
@@ -216,7 +332,27 @@ body {
         gap: 6px;
     }
 
+    .style-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
-.heading {
-    text-align: center;
+
+
+/* Responsive Design - Mobile */
+
+@media (max-width: 480px) {
+
+    .style-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .style-card {
+        height: 230px;
+    }
+
+    .heading {
+        font-size: 26px;
+    }
+
 }
